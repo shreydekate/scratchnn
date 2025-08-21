@@ -1,0 +1,5 @@
+/mnt/c/Users/shrey/Documents/Personal/Projects/C++/scratchnn/build/CMakeFiles/neural.dir
+/mnt/c/Users/shrey/Documents/Personal/Projects/C++/scratchnn/build/CMakeFiles/xor.dir
+/mnt/c/Users/shrey/Documents/Personal/Projects/C++/scratchnn/build/CMakeFiles/mnist.dir
+/mnt/c/Users/shrey/Documents/Personal/Projects/C++/scratchnn/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/shrey/Documents/Personal/Projects/C++/scratchnn/build/CMakeFiles/rebuild_cache.dir
